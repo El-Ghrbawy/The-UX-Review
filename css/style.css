@@ -295,9 +295,9 @@ a {
   padding: 16px 32px;
   background-color: white;
   color: black;
-  border: 2px solid black;
-  border-radius: 6px;
-  box-shadow: 5px 5px 0 black;
+  border: 4px solid black;
+  /* border-radius: 6px; */
+  box-shadow: 6px 6px 0 black;
   transition: transform 150ms, box-shadow 150ms;
   font-weight: 700;
   line-height: 25px;
@@ -307,7 +307,9 @@ a {
 }
 
 .home-btns button:first-child {
-  background-color: lightslategrey;
+  background-color: black;
+  color: white;
+
 }
 
 
@@ -404,6 +406,41 @@ a {
     transform: translate(-4px, -4px);
 
   }
+
+  .home-content>span {
+    line-height: 20px;
+    font-size: 14px;
+    padding: 8px 16px;
+    margin-bottom: 24px;
+  }
+
+  .home-content h2 {
+    line-height: 90px;
+    font-size: 72px;
+    margin-bottom: 32px;
+  }
+
+  .home-content p {
+    line-height: 32px;
+    font-size: 24px;
+    padding: 16px;
+    margin-bottom: 32px;
+  }
+
+  .home-btns button {
+
+    line-height: 28px;
+    font-size: 20px;
+
+  }
+
+  .home-btns button:first-child {
+
+    line-height: 28px;
+    font-size: 20px;
+
+  }
+
 
 
 }
@@ -1261,10 +1298,10 @@ p {
     width: 50%;
   }
 
-.media-author{
-  display: flex;
-  column-gap: 30px;
-}
+  .media-author {
+    display: flex;
+    column-gap: 30px;
+  }
 
 
   .header-authors h3 {
